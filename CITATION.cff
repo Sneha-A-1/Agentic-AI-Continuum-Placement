@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the book chapter."
+title: "Placement of Agentic AI Components Across the Edge–Fog–Cloud Continuum"
+type: software
+version: 1.0.0
+date-released: 2026-12-01
+license: MIT
+authors:
+  - given-names: Sneha
+    affiliation: "Graphic Era (Deemed to be University), Dehradun, India"
+  - family-names: Singh
+    given-names: Prabh Deep
+    affiliation: "Graphic Era (Deemed to be University), Dehradun, India"
+  - family-names: Kaur
+    given-names: Narinder
+    affiliation: "Chandigarh University, Mohali, India"
+preferred-citation:
+  type: book-section
+  title: "Placement of Agentic AI Components Across the Edge–Fog–Cloud Continuum"
+  collection-title: "Agentic AI: Architectures, Applications and Governance"
+  publisher:
+    name: "Bentham Science Publishers"
+  year: 2026
+  authors:
+    - given-names: Sneha
+    - family-names: Singh
+      given-names: Prabh Deep
+    - family-names: Kaur
+      given-names: Narinder

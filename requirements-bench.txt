@@ -1,0 +1,3 @@
+# Edge benchmark only. Install with a generic (non-native) build, as in the chapter:
+#   CMAKE_ARGS="-DGGML_NATIVE=OFF" pip install -r requirements-bench.txt --no-cache-dir
+llama-cpp-python==0.3.38

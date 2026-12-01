@@ -1,0 +1,94 @@
+{
+ "platform": "Linux-6.18.44-fc-v1045-x86_64-with-glibc2.39",
+ "python": "3.13.18",
+ "results": [
+  {
+   "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+   "prompt_tokens": 128,
+   "gen_tokens_max": 64,
+   "reps": 5,
+   "ttft_s_mean": 1.501734017600029,
+   "ttft_s_sd": 0.10275942377948427,
+   "prefill_tok_per_s": 85.23480090339903,
+   "decode_tok_per_s_mean": 20.254765860316837,
+   "decode_tok_per_s_sd": 0.8374210393134006
+  },
+  {
+   "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+   "prompt_tokens": 512,
+   "gen_tokens_max": 64,
+   "reps": 5,
+   "ttft_s_mean": 6.519669003600006,
+   "ttft_s_sd": 1.1301274926825593,
+   "prefill_tok_per_s": 78.53159412192333,
+   "decode_tok_per_s_mean": 19.23383362118772,
+   "decode_tok_per_s_sd": 1.9501953463869037
+  },
+  {
+   "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+   "prompt_tokens": 1024,
+   "gen_tokens_max": 64,
+   "reps": 5,
+   "ttft_s_mean": 12.488670657599982,
+   "ttft_s_sd": 0.4706116275632618,
+   "prefill_tok_per_s": 81.99431533386179,
+   "decode_tok_per_s_mean": 18.301319736147132,
+   "decode_tok_per_s_sd": 1.5680665304986348
+  },
+  {
+   "model": "Qwen2.5-0.5B-Instruct Q4_K_M",
+   "prompt_tokens": 2048,
+   "gen_tokens_max": 64,
+   "reps": 5,
+   "ttft_s_mean": 31.560998510400033,
+   "ttft_s_sd": 1.8175689946055886,
+   "prefill_tok_per_s": 64.89021566681863,
+   "decode_tok_per_s_mean": 15.957044639490874,
+   "decode_tok_per_s_sd": 0.46258655372552077
+  },
+  {
+   "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+   "prompt_tokens": 128,
+   "gen_tokens_max": 64,
+   "reps": 5,
+   "ttft_s_mean": 3.0035699538000697,
+   "ttft_s_sd": 0.2694265432755699,
+   "prefill_tok_per_s": 42.61595433729,
+   "decode_tok_per_s_mean": 8.128441887865893,
+   "decode_tok_per_s_sd": 1.8562238881043172
+  },
+  {
+   "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+   "prompt_tokens": 512,
+   "gen_tokens_max": 64,
+   "reps": 5,
+   "ttft_s_mean": 11.287756482799931,
+   "ttft_s_sd": 0.22327581298825805,
+   "prefill_tok_per_s": 45.35888072888318,
+   "decode_tok_per_s_mean": 8.576494299490575,
+   "decode_tok_per_s_sd": 0.2724426213982892
+  },
+  {
+   "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+   "prompt_tokens": 1024,
+   "gen_tokens_max": 64,
+   "reps": 5,
+   "ttft_s_mean": 22.562536834599996,
+   "ttft_s_sd": 1.6339744048841989,
+   "prefill_tok_per_s": 45.384967457634474,
+   "decode_tok_per_s_mean": 8.000230259615602,
+   "decode_tok_per_s_sd": 0.617803035638709
+  },
+  {
+   "model": "Qwen2.5-1.5B-Instruct Q4_K_M",
+   "prompt_tokens": 2048,
+   "gen_tokens_max": 64,
+   "reps": 5,
+   "ttft_s_mean": 50.98431242319998,
+   "ttft_s_sd": 4.837635019479961,
+   "prefill_tok_per_s": 40.16921877852127,
+   "decode_tok_per_s_mean": 7.29317686090047,
+   "decode_tok_per_s_sd": 1.3620465013269554
+  }
+ ]
+}

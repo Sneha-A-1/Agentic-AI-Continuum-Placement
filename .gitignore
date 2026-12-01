@@ -1,0 +1,10 @@
+# Large or third-party inputs: downloaded by scripts/download_inputs.py, not committed
+models/*.gguf
+data/*.csv
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
